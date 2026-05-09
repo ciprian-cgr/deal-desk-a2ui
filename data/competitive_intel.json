@@ -1,0 +1,250 @@
+{
+    "healthcare": {
+        "primaryCompetitors": [
+            {
+                "name": "FluxHealth",
+                "positioning": "Healthcare-focused analytics platform that competes aggressively on price but is weaker for multi-region deployments and complex BAA requirements.",
+                "typicalDiscountTactic": "Prices approximately 25-35% below Helios for midmarket healthcare accounts and frames its offer as a purpose-built clinical analytics alternative.",
+                "typicalOfferRange": "$130k-$350k for midmarket healthcare; $750k-$2.5M for regional health systems"
+            }
+        ],
+        "recentWins": [
+            {
+                "customerName": "Mercy Health Partners",
+                "competitor": "FluxHealth",
+                "dealSizeUsd": 420000,
+                "winReason": "Helios won on stronger multi-region governance and a more complete BAA support package across four regional clinics.",
+                "closedAt": "2024-05-21"
+            },
+            {
+                "customerName": "Lakeside Medical Systems",
+                "competitor": "FluxHealth",
+                "dealSizeUsd": 880000,
+                "winReason": "Helios won because the customer needed cross-site data controls and deeper audit evidence than FluxHealth could provide.",
+                "closedAt": "2024-10-25"
+            },
+            {
+                "customerName": "Crestview Life Sciences",
+                "competitor": "FluxHealth",
+                "dealSizeUsd": 1120000,
+                "winReason": "Helios won on regulated data governance, committed storage economics, and better support for mixed research and clinical reporting workloads.",
+                "closedAt": "2025-10-21"
+            },
+            {
+                "customerName": "Solace Community Health",
+                "competitor": "FluxHealth",
+                "dealSizeUsd": 205000,
+                "winReason": "Helios won after agreeing to standard HIPAA business associate terms without narrowing audit obligations.",
+                "closedAt": "2026-04-17"
+            }
+        ],
+        "recentLosses": [
+            {
+                "customerName": "Canyon Family Care",
+                "competitor": "FluxHealth",
+                "dealSizeUsd": 175000,
+                "lossReason": "FluxHealth won a follow-on department expansion because price was the deciding factor and its quote was roughly 32% below Helios.",
+                "closedAt": "2025-02-12"
+            },
+            {
+                "customerName": "Westbridge Imaging Group",
+                "competitor": "FluxHealth",
+                "dealSizeUsd": 260000,
+                "lossReason": "The customer selected FluxHealth after procurement prioritized near-term budget relief over multi-region resilience.",
+                "closedAt": "2025-08-29"
+            },
+            {
+                "customerName": "Acme Hospital",
+                "competitor": "FluxHealth",
+                "dealSizeUsd": 200000,
+                "lossReason": "Renewal is at risk because FluxHealth quoted approximately 30% below Helios for comparable midmarket healthcare reporting scope.",
+                "closedAt": "2026-04-30"
+            }
+        ],
+        "commonObjections": [
+            "FluxHealth is materially cheaper for comparable midmarket healthcare analytics scope.",
+            "Helios BAA and audit support are valuable but difficult for procurement to quantify.",
+            "Customers ask whether Helios multi-region capabilities are necessary for smaller provider networks."
+        ],
+        "winRateLast12Mo": 0.64
+    },
+    "defense": {
+        "primaryCompetitors": [
+            {
+                "name": "Sentinel Federal",
+                "positioning": "Defense-oriented incumbent platform with longer CMMC certification history and strong familiarity among federal systems integrators.",
+                "typicalDiscountTactic": "Offers modest headline discounts while bundling compliance advisory hours and migration support into longer-term commitments.",
+                "typicalOfferRange": "$900k-$4.5M for defense programs"
+            }
+        ],
+        "recentWins": [
+            {
+                "customerName": "Atlas Federal Systems",
+                "competitor": "Sentinel Federal",
+                "dealSizeUsd": 2800000,
+                "winReason": "Helios won on faster workload onboarding and stronger analytics performance while satisfying restricted security review requirements.",
+                "closedAt": "2024-06-03"
+            },
+            {
+                "customerName": "Eclipse Defense Analytics",
+                "competitor": "Sentinel Federal",
+                "dealSizeUsd": 3400000,
+                "winReason": "Helios won after architecture review showed better scalability for controlled data residency workloads.",
+                "closedAt": "2024-12-18"
+            },
+            {
+                "customerName": "Vector Command Technologies",
+                "competitor": "Sentinel Federal",
+                "dealSizeUsd": 4100000,
+                "winReason": "Helios won on premium security support, strong margin economics, and avoidance of non-standard indemnity terms.",
+                "closedAt": "2025-08-21"
+            }
+        ],
+        "recentLosses": [
+            {
+                "customerName": "Orion Mission Systems",
+                "competitor": "Sentinel Federal",
+                "dealSizeUsd": 1750000,
+                "lossReason": "Sentinel Federal won because its longer CMMC certification history reduced perceived program risk.",
+                "closedAt": "2025-05-14"
+            },
+            {
+                "customerName": "Kepler Tactical Networks",
+                "competitor": "Sentinel Federal",
+                "dealSizeUsd": 2200000,
+                "lossReason": "The customer preferred Sentinel Federal due to existing procurement approvals and lower legal review burden.",
+                "closedAt": "2025-11-03"
+            }
+        ],
+        "commonObjections": [
+            "Sentinel Federal has been certified and deployed in defense environments longer.",
+            "Legal teams ask whether Helios will accept expanded indemnification for export-control failures.",
+            "Security teams request deeper CMMC L2 and ITAR evidence before commercial approval."
+        ],
+        "winRateLast12Mo": 0.58
+    },
+    "financial": {
+        "primaryCompetitors": [
+            {
+                "name": "Apex Cloud",
+                "positioning": "Financial-services data platform with strong low-latency analytics performance but weaker compliance packaging for audit-heavy customers.",
+                "typicalDiscountTactic": "Leads with performance benchmarks and offers aggressive compute credits rather than large seat-price reductions.",
+                "typicalOfferRange": "$500k-$3.5M for financial services; $1.5M-$5M for trading and brokerage workloads"
+            }
+        ],
+        "recentWins": [
+            {
+                "customerName": "Silvergate Capital Group",
+                "competitor": "Apex Cloud",
+                "dealSizeUsd": 1750000,
+                "winReason": "Helios won because the customer prioritized audit evidence, retention workflows, and security review support over raw query latency.",
+                "closedAt": "2024-08-04"
+            },
+            {
+                "customerName": "Sterling Quant Services",
+                "competitor": "Apex Cloud",
+                "dealSizeUsd": 2450000,
+                "winReason": "Helios won on governance controls and auditability despite Apex Cloud showing better latency in selected benchmark tests.",
+                "closedAt": "2024-11-19"
+            },
+            {
+                "customerName": "Monarch Audit Services",
+                "competitor": "Apex Cloud",
+                "dealSizeUsd": 980000,
+                "winReason": "Helios won due to stronger retention evidence and cleaner support for regulated audit analytics.",
+                "closedAt": "2025-12-22"
+            }
+        ],
+        "recentLosses": [
+            {
+                "customerName": "Falkirk Options Exchange",
+                "competitor": "Apex Cloud",
+                "dealSizeUsd": 1900000,
+                "lossReason": "Apex Cloud won because ultra-low-latency workloads outweighed Helios compliance and governance advantages.",
+                "closedAt": "2025-06-11"
+            },
+            {
+                "customerName": "Briarstone Trading Desk",
+                "competitor": "Apex Cloud",
+                "dealSizeUsd": 1350000,
+                "lossReason": "The customer selected Apex Cloud after benchmarking showed faster intraday analytics performance.",
+                "closedAt": "2025-09-18"
+            },
+            {
+                "customerName": "Apex Capital Trading",
+                "competitor": "Apex Cloud",
+                "dealSizeUsd": 2000000,
+                "lossReason": "Renewal is at risk because Apex Cloud is positioning lower latency and richer uptime commitments for trading workloads.",
+                "closedAt": "2026-04-24"
+            }
+        ],
+        "commonObjections": [
+            "Apex Cloud benchmarks faster for latency-sensitive trading analytics.",
+            "Customers ask whether Helios can support stricter uptime guarantees without large service credit exposure.",
+            "Financial buyers require clear FINRA, SOX, and SEC 17a-4 evidence before accepting premium pricing."
+        ],
+        "winRateLast12Mo": 0.61
+    },
+    "midmarket": {
+        "primaryCompetitors": [
+            {
+                "name": "CloudCore SMB",
+                "positioning": "Low-cost midmarket analytics platform that is easy to buy but lacks mature audit, compliance, and governance capabilities.",
+                "typicalDiscountTactic": "Undercuts Helios on subscription price and bundles onboarding to reduce first-year cash outlay.",
+                "typicalOfferRange": "$80k-$250k for small and midmarket customers; $250k-$600k for larger midmarket rollouts"
+            }
+        ],
+        "recentWins": [
+            {
+                "customerName": "Keystone Logistics",
+                "competitor": "CloudCore SMB",
+                "dealSizeUsd": 220000,
+                "winReason": "Helios won because the customer needed stronger governed operational reporting and accepted standard payment terms.",
+                "closedAt": "2025-02-21"
+            },
+            {
+                "customerName": "Frontier Field Services",
+                "competitor": "CloudCore SMB",
+                "dealSizeUsd": 275000,
+                "winReason": "Helios won on better migration support and clearer path from spreadsheet reporting to governed analytics.",
+                "closedAt": "2025-08-06"
+            },
+            {
+                "customerName": "Beacon Home Goods",
+                "competitor": "CloudCore SMB",
+                "dealSizeUsd": 165000,
+                "winReason": "Helios won after a small onboarding concession while keeping standard contract and payment terms.",
+                "closedAt": "2025-12-09"
+            }
+        ],
+        "recentLosses": [
+            {
+                "customerName": "Riverside Mfg",
+                "competitor": "CloudCore SMB",
+                "dealSizeUsd": 185000,
+                "lossReason": "CloudCore SMB won the expansion phase by offering lower first-year cash outlay and simpler procurement.",
+                "closedAt": "2025-01-31"
+            },
+            {
+                "customerName": "Triad Manufacturing Co",
+                "competitor": "CloudCore SMB",
+                "dealSizeUsd": 245000,
+                "lossReason": "Helios required exception approval at low margin while CloudCore SMB offered simpler pricing and faster contracting.",
+                "closedAt": "2026-02-02"
+            },
+            {
+                "customerName": "Riverside Retail",
+                "competitor": "CloudCore SMB",
+                "dealSizeUsd": 300000,
+                "lossReason": "Renewal is commercially exposed because CloudCore SMB offered cheaper subscription pricing and more flexible payment timing.",
+                "closedAt": "2026-04-27"
+            }
+        ],
+        "commonObjections": [
+            "CloudCore SMB is cheaper and easier for finance teams to approve.",
+            "Midmarket customers question whether audit support and governance justify the premium.",
+            "Customers with weak cashflow often push for deferred payment or back-loaded billing."
+        ],
+        "winRateLast12Mo": 0.55
+    }
+}

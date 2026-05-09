@@ -53,33 +53,28 @@ else
     esac
     return 1
   }
-  for VAR in GEMINI_API_KEY NOTION_TOKEN NOTION_LEADS_DATABASE_ID; do
-    val="$(read_var "$VAR" || true)"
-    if is_stub "$val"; then
-      case "$VAR" in
-        GEMINI_API_KEY)
-          PROBLEMS+=("$VAR is unset (or a stub) in apps/agent/.env. Get a key at https://aistudio.google.com -> Get API key.")
-          ;;
-        NOTION_TOKEN)
-          PROBLEMS+=("$VAR is unset (or a stub) in apps/agent/.env. Get a token at https://notion.so/my-integrations -> New integration -> Internal Integration Token.")
-          ;;
-        NOTION_LEADS_DATABASE_ID)
-          PROBLEMS+=("$VAR is unset in apps/agent/.env. Paste the database id from your Notion database URL.")
-          ;;
-      esac
-    fi
-  done
+  # Helios fork: stub GEMINI is only a warning (noop runtime is intentional
+  # fallback); Notion vars are entirely optional (we don't use Notion in v1).
+  gemini_val="$(read_var GEMINI_API_KEY || true)"
+  if is_stub "$gemini_val"; then
+    echo "  WARN: GEMINI_API_KEY is unset (or a stub) — agent will boot in noop fallback. Set a real key from https://aistudio.google.com to enable live agent."
+  fi
+  notion_token="$(read_var NOTION_TOKEN || true)"
+  notion_db="$(read_var NOTION_LEADS_DATABASE_ID || true)"
+  if ! is_stub "$notion_token" && ! is_stub "$notion_db"; then
+    NOTION_CONFIGURED=1
+  else
+    NOTION_CONFIGURED=0
+    echo "  INFO: Notion not configured — Notion-backed tools disabled (this is fine for the Helios deal-desk build)."
+  fi
 fi
 
-# ---------- 4. Notion reachable + database shared ---------------------------
-# Only run the live health check if the env vars passed (no point hitting the
-# network when we know auth will fail). The script prints OK: ... or FAIL: ...
-# with the share-gotcha fix on a 404.
-if [[ ${#PROBLEMS[@]} -eq 0 ]]; then
+# ---------- 4. Notion reachable + database shared (only if configured) -----
+# Skip entirely if Notion isn't set up — we only ping the API when we have
+# real credentials to validate.
+if [[ ${#PROBLEMS[@]} -eq 0 ]] && [[ "${NOTION_CONFIGURED:-0}" == "1" ]]; then
   HEALTH_OUT="$(cd "$REPO_ROOT/apps/agent" && uv run python -m src.notion_tools --check 2>&1 || true)"
   if ! grep -q "^OK: " <<<"$HEALTH_OUT"; then
-    # Pass the FAIL output through verbatim — the --check flag already
-    # formats the share-gotcha fix instructions when applicable.
     PROBLEMS+=("Notion health check failed:
 $HEALTH_OUT")
   fi

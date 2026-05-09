@@ -1,0 +1,290 @@
+[
+    {
+    "customerId": "acme-hospital",
+    "name": "Acme Hospital",
+    "industry": "healthcare",
+    "sizeBand": "midmarket",
+    "currentArrUsd": 200000,
+    "customerSinceMonths": 36,
+    "relationshipHealth": "at_risk",
+    "creditRating": "B",
+    "priorContracts": [
+    {
+    "signedAt": "2023-05-15",
+    "termMonths": 12,
+    "arrUsd": 125000,
+    "discountPct": 0.12,
+    "marginPct": 0.42
+    },
+    {
+    "signedAt": "2024-05-20",
+    "termMonths": 12,
+    "arrUsd": 165000,
+    "discountPct": 0.18,
+    "marginPct": 0.38
+    },
+    {
+    "signedAt": "2025-05-28",
+    "termMonths": 12,
+    "arrUsd": 190000,
+    "discountPct": 0.22,
+    "marginPct": 0.34
+    }
+    ],
+    "churnRiskAnnual": 0.14,
+    "notableHistory": "Acme Hospital has expanded usage steadily but remains price-sensitive after a delayed analytics modernization budget. Relationship health deteriorated after FluxHealth quoted a materially lower price for comparable healthcare reporting workloads."
+    },
+    {
+    "customerId": "northrop-defense-solutions",
+    "name": "Northrop Defense Solutions",
+    "industry": "defense",
+    "sizeBand": "large",
+    "currentArrUsd": 1500000,
+    "customerSinceMonths": 24,
+    "relationshipHealth": "strong",
+    "creditRating": "A",
+    "priorContracts": [
+    {
+    "signedAt": "2024-06-10",
+    "termMonths": 12,
+    "arrUsd": 950000,
+    "discountPct": 0.08,
+    "marginPct": 0.56
+    },
+    {
+    "signedAt": "2025-06-14",
+    "termMonths": 12,
+    "arrUsd": 1250000,
+    "discountPct": 0.11,
+    "marginPct": 0.53
+    }
+    ],
+    "churnRiskAnnual": 0.03,
+    "notableHistory": "Northrop Defense Solutions has been a reliable expansion account with strong executive sponsorship and clean payment history. Prior contracts avoided non-standard IP ownership language and kept liability capped."
+    },
+    {
+    "customerId": "apex-capital-trading",
+    "name": "Apex Capital Trading",
+    "industry": "financial",
+    "sizeBand": "large",
+    "currentArrUsd": 2000000,
+    "customerSinceMonths": 18,
+    "relationshipHealth": "stable",
+    "creditRating": "A",
+    "priorContracts": [
+    {
+    "signedAt": "2024-11-12",
+    "termMonths": 18,
+    "arrUsd": 1600000,
+    "discountPct": 0.10,
+    "marginPct": 0.49
+    }
+    ],
+    "churnRiskAnnual": 0.06,
+    "notableHistory": "Apex Capital Trading runs latency-sensitive analytics workloads and has consistently pushed for stronger uptime commitments. The account has high expansion potential but is demanding on support and service assurances."
+    },
+    {
+    "customerId": "riverside-retail",
+    "name": "Riverside Retail",
+    "industry": "midmarket",
+    "sizeBand": "midmarket",
+    "currentArrUsd": 300000,
+    "customerSinceMonths": 24,
+    "relationshipHealth": "stable",
+    "creditRating": "C",
+    "priorContracts": [
+    {
+    "signedAt": "2024-05-30",
+    "termMonths": 12,
+    "arrUsd": 210000,
+    "discountPct": 0.16,
+    "marginPct": 0.31
+    },
+    {
+    "signedAt": "2025-05-28",
+    "termMonths": 12,
+    "arrUsd": 260000,
+    "discountPct": 0.20,
+    "marginPct": 0.29
+    }
+    ],
+    "churnRiskAnnual": 0.09,
+    "notableHistory": "Riverside Retail has grown usage across merchandising and inventory teams but has a weak payment profile. Finance previously flagged slow collections and elevated DSO risk."
+    },
+    {
+    "customerId": "mercy-health-partners",
+    "name": "Mercy Health Partners",
+    "industry": "healthcare",
+    "sizeBand": "midmarket",
+    "currentArrUsd": 420000,
+    "customerSinceMonths": 30,
+    "relationshipHealth": "strong",
+    "creditRating": "A",
+    "priorContracts": [
+    {
+    "signedAt": "2023-11-18",
+    "termMonths": 12,
+    "arrUsd": 260000,
+    "discountPct": 0.10,
+    "marginPct": 0.46
+    },
+    {
+    "signedAt": "2024-05-21",
+    "termMonths": 24,
+    "arrUsd": 420000,
+    "discountPct": 0.18,
+    "marginPct": 0.41
+    }
+    ],
+    "churnRiskAnnual": 0.04,
+    "notableHistory": "Mercy Health Partners expanded Helios across four regional clinics after a competitive evaluation against FluxHealth. The account has maintained strong adoption and steady usage growth."
+    },
+    {
+    "customerId": "atlas-federal-systems",
+    "name": "Atlas Federal Systems",
+    "industry": "defense",
+    "sizeBand": "large",
+    "currentArrUsd": 2800000,
+    "customerSinceMonths": 22,
+    "relationshipHealth": "strong",
+    "creditRating": "A",
+    "priorContracts": [
+    {
+    "signedAt": "2024-06-03",
+    "termMonths": 36,
+    "arrUsd": 2800000,
+    "discountPct": 0.12,
+    "marginPct": 0.54
+    }
+    ],
+    "churnRiskAnnual": 0.03,
+    "notableHistory": "Atlas Federal Systems selected Helios for a secure workload modernization program with strict review requirements. Security diligence was intensive, but the deal closed with standard commercial protections."
+    },
+    {
+    "customerId": "sterling-quant-services",
+    "name": "Sterling Quant Services",
+    "industry": "financial",
+    "sizeBand": "large",
+    "currentArrUsd": 2450000,
+    "customerSinceMonths": 18,
+    "relationshipHealth": "strong",
+    "creditRating": "A",
+    "priorContracts": [
+    {
+    "signedAt": "2024-11-19",
+    "termMonths": 36,
+    "arrUsd": 2450000,
+    "discountPct": 0.08,
+    "marginPct": 0.53
+    }
+    ],
+    "churnRiskAnnual": 0.03,
+    "notableHistory": "Sterling Quant Services closed at strong margin due to premium trading analytics workloads and high committed usage. Procurement compared Helios against Apex Cloud but favored Helios for governance controls."
+    },
+    {
+    "customerId": "harvestline-foods",
+    "name": "Harvestline Foods",
+    "industry": "midmarket",
+    "sizeBand": "midmarket",
+    "currentArrUsd": 320000,
+    "customerSinceMonths": 7,
+    "relationshipHealth": "stable",
+    "creditRating": "B",
+    "priorContracts": [
+    {
+    "signedAt": "2025-10-03",
+    "termMonths": 36,
+    "arrUsd": 320000,
+    "discountPct": 0.34,
+    "marginPct": 0.24
+    }
+    ],
+    "churnRiskAnnual": 0.08,
+    "notableHistory": "Harvestline Foods required near-floor pricing to displace incumbent reporting tools. The account is strategically useful for midmarket references but has below-average margin."
+    },
+    {
+    "customerId": "civic-data-authority",
+    "name": "Civic Data Authority",
+    "industry": "government",
+    "sizeBand": "midmarket",
+    "currentArrUsd": 960000,
+    "customerSinceMonths": 22,
+    "relationshipHealth": "stable",
+    "creditRating": "A",
+    "priorContracts": [
+    {
+    "signedAt": "2024-07-02",
+    "termMonths": 24,
+    "arrUsd": 960000,
+    "discountPct": 0.09,
+    "marginPct": 0.47
+    }
+    ],
+    "churnRiskAnnual": 0.05,
+    "notableHistory": "Civic Data Authority completed extended vendor diligence without requesting unusual commercial terms. The account is stable but dependent on annual public-sector budget approvals."
+    },
+    {
+    "customerId": "elmbridge-university",
+    "name": "Elmbridge University",
+    "industry": "education",
+    "sizeBand": "midmarket",
+    "currentArrUsd": 260000,
+    "customerSinceMonths": 16,
+    "relationshipHealth": "stable",
+    "creditRating": "B",
+    "priorContracts": [
+    {
+    "signedAt": "2025-01-06",
+    "termMonths": 24,
+    "arrUsd": 260000,
+    "discountPct": 0.18,
+    "marginPct": 0.35
+    }
+    ],
+    "churnRiskAnnual": 0.07,
+    "notableHistory": "Elmbridge University uses Helios for research reporting and student success dashboards. Procurement remains budget-conscious, but usage is consistent across departments."
+    },
+    {
+    "customerId": "vector-command-technologies",
+    "name": "Vector Command Technologies",
+    "industry": "defense",
+    "sizeBand": "large",
+    "currentArrUsd": 4100000,
+    "customerSinceMonths": 9,
+    "relationshipHealth": "strong",
+    "creditRating": "A",
+    "priorContracts": [
+    {
+    "signedAt": "2025-08-21",
+    "termMonths": 36,
+    "arrUsd": 4100000,
+    "discountPct": 0.09,
+    "marginPct": 0.56
+    }
+    ],
+    "churnRiskAnnual": 0.02,
+    "notableHistory": "Vector Command Technologies is one of the highest-margin defense customers in the current book. The contract includes premium security support but no non-standard indemnity or IP ownership terms."
+    },
+    {
+    "customerId": "coral-reef-insurance",
+    "name": "Coral Reef Insurance",
+    "industry": "financial",
+    "sizeBand": "midmarket",
+    "currentArrUsd": 680000,
+    "customerSinceMonths": 15,
+    "relationshipHealth": "at_risk",
+    "creditRating": "B",
+    "priorContracts": [
+    {
+    "signedAt": "2025-02-04",
+    "termMonths": 24,
+    "arrUsd": 680000,
+    "discountPct": 0.21,
+    "marginPct": 0.37
+    }
+    ],
+    "churnRiskAnnual": 0.12,
+    "notableHistory": "Coral Reef Insurance received a moderate discount in exchange for committed usage minimums. The relationship is at risk because internal sponsors have changed and Apex Cloud is actively competing for renewal."
+    }
+    ]
+    

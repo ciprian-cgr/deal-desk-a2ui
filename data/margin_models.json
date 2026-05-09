@@ -1,0 +1,28 @@
+{
+    "baseListPricePerSeatMonthly": 185,
+    "usageRateUsdPerTbMonth": 36,
+    "usageRateUsdPerComputeHour": 0.61,
+    "fixedDeliveryCostsByTierAnnualUsd": {
+    "starter": 18000,
+    "professional": 42000,
+    "enterprise": 135000
+    },
+    "variableCogsPct": 0.35,
+    "industryPremiumApplied": {
+    "healthcare": 1.12,
+    "defense": 1.25,
+    "financial": 1.08,
+    "midmarket": 0.95,
+    "education": 0.85,
+    "government": 1.1
+    },
+    "formulaNote": "Margin is computed by first applying the industry premium to list revenue from seats, storage, and compute, then applying the proposed discount to determine net contract value. Estimated cost is modeled as variable COGS on net revenue plus fixed annual delivery costs for the selected tier, prorated by contract term. Margin equals net revenue minus estimated total cost, divided by net revenue. Custom terms such as enhanced SLA, premium support, deferred billing, or regulated audit obligations may add incremental costs before final approval.",
+    "worked_example": {
+    "scenario": "Acme Hospital, 35% discount on $200k 18mo",
+    "listMargin": 0.43,
+    "proposedMargin": 0.27,
+    "floorMargin": 0.3,
+    "breachesFloor": true
+    }
+    }
+    

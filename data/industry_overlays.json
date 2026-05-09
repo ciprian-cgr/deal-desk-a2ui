@@ -1,0 +1,239 @@
+{
+    "healthcare": {
+        "frameworks": [
+            {
+                "name": "HIPAA",
+                "fullName": "Health Insurance Portability and Accountability Act",
+                "summary": "HIPAA applies when Helios processes protected health information for covered entities or business associates.",
+                "keyRequirements": [
+                    "BAA required before PHI access",
+                    "access controls required for PHI workloads",
+                    "audit logs retained 6 years",
+                    "breach notification process required",
+                    "minimum necessary access principles apply"
+                ],
+                "ourPosture": "supported_at_premium",
+                "citationRef": "overlay:healthcare-hipaa"
+            },
+            {
+                "name": "HITECH",
+                "fullName": "Health Information Technology for Economic and Clinical Health Act",
+                "summary": "HITECH strengthens HIPAA enforcement and breach notification obligations for electronic protected health information.",
+                "keyRequirements": [
+                    "breach notification required for unsecured ePHI",
+                    "encryption posture must be documented",
+                    "security incident response evidence required",
+                    "audit controls required for ePHI systems"
+                ],
+                "ourPosture": "supported_at_premium",
+                "citationRef": "overlay:healthcare-hitech"
+            }
+        ],
+        "contractClausesAffected": [
+            "BAA",
+            "breach_notification",
+            "audit_rights",
+            "data_security",
+            "data_residency",
+            "subprocessor_disclosure"
+        ],
+        "premiumMultiplier": 1.12
+    },
+    "defense": {
+        "frameworks": [
+            {
+                "name": "CMMC Level 2",
+                "fullName": "Cybersecurity Maturity Model Certification Level 2",
+                "summary": "CMMC Level 2 applies to defense contractors handling controlled unclassified information in Department of Defense supply chains.",
+                "keyRequirements": [
+                    "CUI access must be role-restricted",
+                    "security controls must map to NIST 800-171",
+                    "incident response procedures must be documented",
+                    "asset inventory required for covered systems",
+                    "security assessment evidence required"
+                ],
+                "ourPosture": "supported_at_premium",
+                "citationRef": "overlay:defense-cmmc-l2"
+            },
+            {
+                "name": "ITAR",
+                "fullName": "International Traffic in Arms Regulations",
+                "summary": "ITAR applies when technical data related to defense articles or services is processed or accessed.",
+                "keyRequirements": [
+                    "export-controlled data must be access-restricted",
+                    "US-person access restrictions may apply",
+                    "data residency and transfer controls required",
+                    "subprocessor review required before covered workload approval"
+                ],
+                "ourPosture": "supported_at_premium",
+                "citationRef": "overlay:defense-itar"
+            },
+            {
+                "name": "NIST 800-171",
+                "fullName": "NIST Special Publication 800-171",
+                "summary": "NIST 800-171 defines security requirements for protecting controlled unclassified information in non-federal systems.",
+                "keyRequirements": [
+                    "multi-factor authentication required",
+                    "audit and accountability controls required",
+                    "configuration management evidence required",
+                    "media protection and access control procedures required",
+                    "incident reporting procedures required"
+                ],
+                "ourPosture": "supported_at_premium",
+                "citationRef": "overlay:defense-nist-800-171"
+            }
+        ],
+        "contractClausesAffected": [
+            "indemnification",
+            "data_residency",
+            "export_controls",
+            "audit_rights",
+            "breach_notification",
+            "security_exhibit",
+            "subprocessor_disclosure"
+        ],
+        "premiumMultiplier": 1.25
+    },
+    "financial": {
+        "frameworks": [
+            {
+                "name": "FINRA",
+                "fullName": "Financial Industry Regulatory Authority Rules",
+                "summary": "FINRA rules affect regulated broker-dealer workloads that require supervision, auditability, and record retention controls.",
+                "keyRequirements": [
+                    "regulated records must be retained according to customer policy",
+                    "audit trails required for supervised activity",
+                    "access controls required for trading and account data",
+                    "supervisory review evidence may be requested"
+                ],
+                "ourPosture": "supported_at_premium",
+                "citationRef": "overlay:financial-finra"
+            },
+            {
+                "name": "SOX",
+                "fullName": "Sarbanes-Oxley Act",
+                "summary": "SOX affects financial reporting systems and controls where Helios supports data used in public-company reporting.",
+                "keyRequirements": [
+                    "change control evidence required",
+                    "access review evidence required",
+                    "financial reporting data lineage required",
+                    "audit logs retained according to customer control policy"
+                ],
+                "ourPosture": "supported_at_premium",
+                "citationRef": "overlay:financial-sox"
+            },
+            {
+                "name": "SEC 17a-4",
+                "fullName": "SEC Rule 17a-4",
+                "summary": "SEC 17a-4 governs retention and preservation of certain broker-dealer records, including electronic records.",
+                "keyRequirements": [
+                    "records must support retention policy enforcement",
+                    "tamper-evident audit history required",
+                    "retrieval procedures must be documented",
+                    "retention exceptions require Legal and Compliance review"
+                ],
+                "ourPosture": "supported_at_premium",
+                "citationRef": "overlay:financial-sec-17a-4"
+            }
+        ],
+        "contractClausesAffected": [
+            "SLA",
+            "audit_rights",
+            "data_retention",
+            "data_security",
+            "breach_notification",
+            "service_credits"
+        ],
+        "premiumMultiplier": 1.08
+    },
+    "midmarket": {
+        "frameworks": [
+            {
+                "name": "SOC2 Type 2",
+                "fullName": "System and Organization Controls 2 Type 2",
+                "summary": "SOC2 Type 2 provides assurance over Helios controls for security, availability, confidentiality, and operational effectiveness over time.",
+                "keyRequirements": [
+                    "current SOC2 Type 2 report provided under NDA",
+                    "security controls must be mapped to customer questionnaire",
+                    "subprocessor list must be available",
+                    "standard breach notification process applies"
+                ],
+                "ourPosture": "in_scope",
+                "citationRef": "overlay:midmarket-soc2-type-2"
+            }
+        ],
+        "contractClausesAffected": [
+            "data_security",
+            "audit_rights",
+            "subprocessor_disclosure",
+            "breach_notification"
+        ],
+        "premiumMultiplier": 0.95
+    },
+    "government": {
+        "frameworks": [
+            {
+                "name": "FedRAMP Moderate",
+                "fullName": "Federal Risk and Authorization Management Program Moderate Baseline",
+                "summary": "FedRAMP Moderate applies to federal cloud workloads requiring standardized security authorization evidence.",
+                "keyRequirements": [
+                    "authorization boundary must be documented",
+                    "control implementation evidence required",
+                    "continuous monitoring package may be required",
+                    "incident response procedures must align to agency requirements",
+                    "government data handling requirements must be reviewed"
+                ],
+                "ourPosture": "supported_at_premium",
+                "citationRef": "overlay:government-fedramp-moderate"
+            },
+            {
+                "name": "FISMA",
+                "fullName": "Federal Information Security Modernization Act",
+                "summary": "FISMA governs federal information security programs and affects vendor evidence obligations for covered systems.",
+                "keyRequirements": [
+                    "security categorization must be confirmed",
+                    "risk assessment evidence may be required",
+                    "agency audit support obligations must be defined",
+                    "security incident reporting process required"
+                ],
+                "ourPosture": "supported_at_premium",
+                "citationRef": "overlay:government-fisma"
+            }
+        ],
+        "contractClausesAffected": [
+            "data_residency",
+            "audit_rights",
+            "security_exhibit",
+            "breach_notification",
+            "subprocessor_disclosure",
+            "termination_assistance"
+        ],
+        "premiumMultiplier": 1.1
+    },
+    "education": {
+        "frameworks": [
+            {
+                "name": "FERPA",
+                "fullName": "Family Educational Rights and Privacy Act",
+                "summary": "FERPA applies when Helios processes student education records on behalf of eligible educational institutions.",
+                "keyRequirements": [
+                    "student record access must be role-restricted",
+                    "school official designation may be required",
+                    "redisclosure restrictions must be documented",
+                    "data deletion or return obligations must be defined",
+                    "parent or student rights workflow must be supported by customer process"
+                ],
+                "ourPosture": "in_scope",
+                "citationRef": "overlay:education-ferpa"
+            }
+        ],
+        "contractClausesAffected": [
+            "data_security",
+            "data_retention",
+            "audit_rights",
+            "subprocessor_disclosure",
+            "termination_assistance"
+        ],
+        "premiumMultiplier": 0.85
+    }
+}

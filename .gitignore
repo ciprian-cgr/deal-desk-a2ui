@@ -28,6 +28,10 @@ apps/mcp/.mcp-use/*
 # first read when Notion isn't configured). Per-checkout, never committed.
 apps/agent/data/leads.local.json
 
+# Helios deal-desk runtime state (operator notes, decisions, spawn cards).
+# Auto-created empty on first use — per-checkout, never committed.
+data/deal-desk-state.json
+
 # Claude Code harness scaffolding (per-checkout, not for downstream teams)
 .claude/
 
